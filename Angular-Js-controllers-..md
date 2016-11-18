@@ -1,0 +1,3 @@
+Module is a container for the different parts of your application like controllers, service, etc. Angular Module is just like main method in java where it says beginning of the program similarly we have module in Angular Js.
+
+Module is the method provided  by Angular JS which take two parameters first one is the module name and second one is the dependency in case if our module is dependent on other module .
